@@ -1,0 +1,92 @@
+body
+{
+    
+    background-image: url("../img/Kal.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Brush Script MT', cursive ;
+    direction:rtl;
+}
+.container
+{
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+ul
+{   list-style: none;
+    margin: 0;
+    padding: 0;
+    direction: ltr;
+    
+}
+header
+{ 
+    padding: 0;
+    margin: 0;
+    color: wheat;
+    padding-top: 0.02%;
+    min-height: 1%;
+    
+}
+header a
+{
+    padding: 0;
+    margin: 0;
+    color: wheat;
+    text-decoration:none ;
+    font-size: 150%;
+    
+}
+a:hover {
+  text-decoration: underline wavy wheat;
+  
+
+}
+header li
+{
+display:inline;
+margin-left: 15%;
+padding: 12 45% 12 45%;
+}
+div {
+    margin-top: 20vh;
+    margin-left: 12%;
+    font-size: 3vw;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: wheat;
+    direction: ltr;
+}
+
+.glow-name {
+   position: fixed;
+    display: block;      /* يخليها تتصرف كبلوك */
+  position: relative;  /* يسمح بالتحريك */
+  top: -150px;
+    margin-left: 70px;
+    color: rgb(241, 116, 235);                               
+    text-decoration: none;       
+    text-shadow: 
+        0 0 3px rgb(97, 84, 97), 
+        0 0 6px rgb(240, 156, 240);
+}
+.my-img {
+my-img{
+  position: fixed;    /* ثابتة بالنسبة للصفحة */
+  top: 100px;       /* تبعد 20px من تحت الصفحة */
+  right:260px;         /* تبعد 15px من الشمال */
+}
+}
+
+/* علشان يمنع الشريط الأبيض */
+html, body {
+  overflow-x: hidden;
+}
+
+/* علشان الخلفية تفضل ثابتة ومغطية الشاشة */
+body {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
